@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "30779d4a29ee9d222a185f84",
+  "owner": "pmfqkkpsu",
+  "repo": "page-c49bf4d60440343f2f85fd35",
+  "title": "青柠",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c49bf4d60440343f2f85fd35",
+      "a": "青柠",
+      "b": "2027官方最新地址导航",
+      "entity": "青柠",
+      "brand": "青柠",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cafec3fad9e4be73328b9980e28c06726e447986971f3feb14244a05805a894c",
+      "content": {
+        "primary_entity": "青柠",
+        "keyword1": "青柠",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，桌面端、移动端与路由器各有适配方案。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "登录青柠账户，根据设备数量与流量需求选择套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，三步用起来",
+          "AI_DESCRIPTION": "，围绕订阅配置与套餐对比展开，帮助访客按设备数量、流量周期与线路需求挑选基础版、旗舰版或团队版。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备数量和订阅周期三个角度说明青柠加速器的实际使用方式。",
+          "AI_FEATURES_TITLE": "套餐、设备与周期",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备，团队版每月 1000GB 支持 20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、平板、电脑可同时在线，按设备数量选择对应套餐，避免超限掉线。",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，周期越长单月成本越低。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "多端在线",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选套餐到客户端配置，按设备与周期完成订阅导入。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "青柠提供基础版、旗舰版与团队版三档订阅，覆盖 3 台到 20 台设备、每月 100GB 到 1000GB 流量需求，支持流媒体解锁与专线加速，按客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "青柠加速器，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "按设备数量与流量灵活订阅",
+          "AI_HIGHLIGHT_3": "年付低至 ¥150 起",
+          "AI_PLANS_INTRO": "基础版适合 3 台设备轻度使用，旗舰版面向 5 台设备流媒体与游戏加速，团队版支持 20 台设备与定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与每月流量需求，在基础版、旗舰版、团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、流量额度与线路类型，确认是否满足使用场景。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "青柠加速器套餐导航",
+          "AI_FAQ_ANSWER_1": "基础版 100GB，旗舰版 300GB，团队版 1000GB，按月重置。流量用尽前可在套餐页升级，差价按剩余周期折算。",
+          "AI_FAQ_ANSWER_2": "基础版 3 台，旗舰版 5 台，团队版 20 台。路由器若整机共享订阅，通常只计一台设备。",
+          "AI_FAQ_ANSWER_3": "旗舰版支持全节点原生流媒体解锁，并带 IPLC 专线游戏加速优化；基础版提供基础流媒体解锁。",
+          "AI_FAQ_ANSWER_4": "年付比月付更划算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，适合长期使用的用户。",
+          "AI_FAQ_ANSWER_5": "在套餐页选择版本并完成付款，随后按所用客户端文档导入订阅链接即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "各套餐每月流量是多少？",
+          "AI_FAQ_QUESTION_2": "套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "哪些套餐支持流媒体与游戏加速？",
+          "AI_FAQ_QUESTION_4": "年付和月付怎么选？",
+          "AI_FAQ_QUESTION_5": "购买后如何开始使用？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "5r5u.com",
+    "host": "5r5u.com"
+  },
+  "file_hashes": {
+    "index.html": "3ae99e42f9b9c1a536b538a7e099d215774edd355a3a5d48603f0a076de18664",
+    "sitemap.xml": "593e2f9160b6225d3c41b06e5d8ae16c7a923c672f09d7249d8ea7581fb937a9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2f4c6b3ace9d0fe2d0c817aa819544ccd4d5a4bacd50c14378027ab15bba16f8",
+    "robots.txt": "7e0f6cd77d438b9cd7c0835c8389cff8f42ec191cb507cafbcbbf0bc71fff9e4",
+    "f0da3bbff47f921bf8add9afb4cbd523.txt": "61825afbd63396a1a25384caa0791285981887e02c8b3cfe962c17a38af4fe77"
+  },
+  "revision": "1ad151e6f4d9089ac82cca28f5bf715e0b7a0714132ca50a83ccb18a9e280f9c"
+}

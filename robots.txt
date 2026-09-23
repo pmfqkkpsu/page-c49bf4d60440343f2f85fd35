@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://5r5u.com/sitemap.xml
